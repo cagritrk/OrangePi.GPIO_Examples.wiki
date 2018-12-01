@@ -1,3 +1,5 @@
+The Orange Pi One & Lite both have a Raspberry Pi model B+ compatible 40-pin, 0.1" connector with several low-speed interfaces. Warning: The header's orientation on these 2 boards is 180°, please check 'pin 1' marking carefully (especially if you plan to insert power through GPIO header)
+
 <table class="wikitable" style="width:700px;">
 <tbody><tr>
 <th colspan="4"> 2x20 Header
